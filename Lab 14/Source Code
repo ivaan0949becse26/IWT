@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Food Menu</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <header>
+        <h1>Food Corner</h1>
+        <p>Enjoy Delicious Food at Affordable Prices</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="welcome" id="home">
+        <h2>Welcome to Food Corner</h2>
+        <p>
+            Welcome to Food Corner, a place where you can explore a variety
+            of delicious food items. We offer fresh, tasty, and affordable
+            meals for everyone. Our menu includes snacks, burgers, pizzas,
+            drinks, and many other food items.
+        </p>
+        <p>
+            Our aim is to provide good quality food and a comfortable
+            experience for our customers.
+        </p>
+    </section>
+
+    <section id="menu">
+        <h2 class="heading">Our Food Menu</h2>
+        <p class="description">
+            Explore our popular food items and choose your favourite meal.
+        </p>
+
+        <div class="menu-container">
+
+            <div class="food-card">
+                <div class="food-image">Pizza</div>
+                <h3>Cheese Pizza</h3>
+                <p>
+                    A delicious pizza prepared with fresh vegetables,
+                    cheese, and tasty toppings.
+                </p>
+                <h4>Price: ₹199</h4>
+                <button>Order Now</button>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">Burger</div>
+                <h3>Veg Burger</h3>
+                <p>
+                    A tasty burger filled with a vegetable patty,
+                    fresh vegetables, and special sauce.
+                </p>
+                <h4>Price: ₹99</h4>
+                <button>Order Now</button>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">Sandwich</div>
+                <h3>Cheese Sandwich</h3>
+                <p>
+                    A freshly prepared sandwich with cheese,
+                    vegetables, and delicious filling.
+                </p>
+                <h4>Price: ₹120</h4>
+                <button>Order Now</button>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">French Fries</div>
+                <h3>French Fries</h3>
+                <p>
+                    Crispy and golden potato fries served as
+                    a perfect snack with your favourite sauce.
+                </p>
+                <h4>Price: ₹80</h4>
+                <button>Order Now</button>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">Pasta</div>
+                <h3>White Sauce Pasta</h3>
+                <p>
+                    Creamy pasta prepared with white sauce,
+                    fresh vegetables, and delicious spices.
+                </p>
+                <h4>Price: ₹150</h4>
+                <button>Order Now</button>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">Cold Coffee</div>
+                <h3>Cold Coffee</h3>
+                <p>
+                    A refreshing cold coffee prepared with milk,
+                    coffee, and ice for a cool experience.
+                </p>
+                <h4>Price: ₹90</h4>
+                <button>Order Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Our Restaurant</h2>
+        <p>
+            Food Corner is a friendly food destination where customers
+            can enjoy different types of meals and snacks. We focus on
+            providing a variety of food choices at reasonable prices.
+            Our menu is designed to offer something for everyone.
+        </p>
+    </section>
+
+    <section class="services">
+        <h2>Why Choose Us?</h2>
+        <div class="service-container">
+            <div class="service-box">
+                <h3>Fresh Food</h3>
+                <p>We focus on serving freshly prepared food items.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Affordable Prices</h3>
+                <p>Our menu offers different food choices at reasonable prices.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Variety of Food</h3>
+                <p>Customers can choose from snacks, meals, and drinks.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: foodcorner@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Address: Main Market, India</p>
+        <p>Thank you for visiting Food Corner!</p>
+        <p>© 2026 Food Corner. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+External CSS File-
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+header {
+    background-color: #9e3d20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+header h1 {
+    margin: 10px;
+    font-size: 35px;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 8px;
+}
+nav a:hover {
+    background-color: #692b18;
+}
+.welcome {
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    text-align: center;
+    line-height: 1.6;
+}
+.heading {
+    text-align: center;
+    color: #9e3d20;
+    margin-top: 30px;
+}
+.description {
+    text-align: center;
+    color: #555555;
+    margin-bottom: 25px;
+}
+.menu-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+}
+.food-card {
+    background-color: white;
+    width: 280px;
+    min-height: 340px;
+    padding: 20px;
+    border: 2px solid #dddddd;
+    border-radius: 10px;
+    text-align: center;
+    flex: 0 1 280px;
+}
+.food-card:hover {
+    background-color: #fff5ee;
+}
+.food-image {
+    height: 100px;
+    background-color: #f4d2bd;
+    color: #75351f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+.food-card h3 {
+    color: #9e3d20;
+}
+.food-card p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+.food-card h4 {
+    color: #287a45;
+}
+button {
+    background-color: #9e3d20;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #692b18;
+}
+.about {
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    text-align: center;
+    line-height: 1.6;
+}
+.about h2 {
+    color: #9e3d20;
+}
+.services {
+    text-align: center;
+    padding: 20px;
+}
+.service-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.service-box {
+    background-color: #f4d2bd;
+    width: 250px;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+    flex: 1 1 220px;
+}
+.service-box h3 {
+    color: #75351f;
+}
+footer {
+    background-color: #9e3d20;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .menu-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .food-card {
+        width: 90%;
+    }
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .service-box {
+        width: 90%;
+    }
+}

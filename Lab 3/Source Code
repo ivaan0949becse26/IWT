@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSE Department</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>COMPUTER SCIENCE AND ENGINEERING</h1>
+        <h2>Welcome to CSE Department</h2>
+        <p>Building Knowledge, Innovation and Technology</p>
+        <p>Learn | Explore | Create | Innovate</p>
+    </header>
+
+    <hr>
+
+    <nav>
+        <h3>Navigation Menu</h3>
+        <a href="#home">Home</a> |
+        <a href="#about">About Us</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#facilities">Facilities</a> |
+        <a href="#faculty">Faculty</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <section id="home">
+        <h2>Home</h2>
+        <p>
+            Welcome to the Department of Computer Science and Engineering.
+            Our department provides quality education and helps students
+            develop technical knowledge, creativity and problem-solving skills.
+        </p>
+        <p>
+            We encourage students to explore new technologies and prepare
+            themselves for future opportunities in the IT industry.
+        </p>
+    </section>
+
+    <hr>
+
+    <section id="about">
+        <h2>About Our Department</h2>
+        <p>
+            The Computer Science and Engineering Department focuses on
+            computer programming, software development, networking,
+            databases and modern computing technologies.
+        </p>
+
+        <h3>Our Vision</h3>
+        <p>
+            To develop skilled and innovative computer science professionals
+            who can contribute to society through technology.
+        </p>
+
+        <h3>Our Mission</h3>
+        <ul>
+            <li>Provide quality technical education.</li>
+            <li>Develop programming and analytical skills.</li>
+            <li>Encourage innovation and creativity.</li>
+            <li>Promote teamwork and practical learning.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="courses">
+        <h2>Courses Offered</h2>
+        <p>Our department provides learning opportunities in various areas:</p>
+
+        <article>
+            <h3>1. C Programming</h3>
+            <p>
+                Students learn basic programming concepts, variables,
+                loops, arrays, functions and problem-solving techniques.
+            </p>
+        </article>
+
+        <article>
+            <h3>2. Web Development</h3>
+            <p>
+                Students learn HTML, CSS and JavaScript to create
+                interactive and informative websites.
+            </p>
+        </article>
+
+        <article>
+            <h3>3. Data Structures</h3>
+            <p>
+                Students study arrays, linked lists, stacks, queues
+                and other important data structures.
+            </p>
+        </article>
+
+        <article>
+            <h3>4. Database Management</h3>
+            <p>
+                Students learn how to store, manage and retrieve data
+                using database systems and SQL.
+            </p>
+        </article>
+
+        <article>
+            <h3>5. Computer Networks</h3>
+            <p>
+                Students understand computer communication,
+                network types and internet technologies.
+            </p>
+        </article>
+    </section>
+
+    <hr>
+
+    <section id="facilities">
+        <h2>Department Facilities</h2>
+        <p>Our department provides various facilities for students:</p>
+
+        <ul>
+            <li>Computer Laboratories</li>
+            <li>High-Speed Internet Connectivity</li>
+            <li>Digital Learning Resources</li>
+            <li>Library and Study Materials</li>
+            <li>Project Development Facilities</li>
+            <li>Smart Classrooms</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="faculty">
+        <h2>Faculty and Teaching Staff</h2>
+        <p>
+            Our department has experienced faculty members who guide
+            students in academic learning, practical work and projects.
+        </p>
+
+        <table border="1" cellpadding="10">
+            <tr>
+                <th>Sr. No.</th>
+                <th>Faculty Designation</th>
+                <th>Department</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Head of Department</td>
+                <td>CSE</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Assistant Professor</td>
+                <td>CSE</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Associate Professor</td>
+                <td>CSE</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Lab Instructor</td>
+                <td>CSE</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <aside>
+        <h2>Important Information</h2>
+        <p><b>Department Highlights:</b></p>
+        <ul>
+            <li>Technical Workshops</li>
+            <li>Programming Competitions</li>
+            <li>Student Projects</li>
+            <li>Technical Seminars</li>
+        </ul>
+
+        <h3>Did You Know?</h3>
+        <p>
+            Computer Science plays an important role in fields such as
+            Artificial Intelligence, Robotics, Cybersecurity and Data Science.
+        </p>
+    </aside>
+
+    <hr>
+
+    <section>
+        <h2>Why Choose Computer Science and Engineering?</h2>
+        <ol>
+            <li>Develop problem-solving skills.</li>
+            <li>Learn modern technologies.</li>
+            <li>Explore software development.</li>
+            <li>Work on innovative projects.</li>
+            <li>Prepare for career opportunities in technology.</li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <p><b>Department:</b> Computer Science and Engineering</p>
+        <p><b>Email:</b> cse@example.com</p>
+        <p><b>Phone:</b> +91-9876543210</p>
+        <p><b>Address:</b> CSE Department, College Campus</p>
+
+        <hr>
+
+        <p>Follow us for the latest department updates.</p>
+        <p>&copy; 2026 CSE Department. All Rights Reserved.</p>
+        <p>Designed for educational purposes.</p>
+    </footer>
+
+</body>
+</html>

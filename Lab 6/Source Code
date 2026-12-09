@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1>STUDENT REGISTRATION FORM</h1>
+
+    <p>
+        Welcome to the Online Student Registration Portal.
+        Please fill in the following details to complete your registration.
+    </p>
+
+    <hr>
+
+    <form>
+
+        <h2>Personal Information</h2>
+
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your full name" required>
+        <br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password"
+               placeholder="Enter your password" required>
+        <br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
+        <br><br>
+
+        <label for="phone">Mobile Number:</label><br>
+        <input type="tel" id="phone" name="phone"
+               placeholder="Enter your mobile number">
+        <br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+
+        <br><br>
+
+        <hr>
+
+        <h2>Academic Information</h2>
+
+        <label for="course">Select Course:</label><br>
+        <select id="course" name="course">
+            <option value="">--Select Course--</option>
+            <option value="CSE">Computer Science Engineering (CSE)</option>
+            <option value="IT">Information Technology (IT)</option>
+            <option value="ECE">Electronics and Communication (ECE)</option>
+            <option value="ME">Mechanical Engineering (ME)</option>
+            <option value="CE">Civil Engineering (CE)</option>
+        </select>
+
+        <br><br>
+
+        <label for="roll">Roll Number:</label><br>
+        <input type="text" id="roll" name="roll"
+               placeholder="Enter your roll number">
+
+        <br><br>
+
+        <label for="qualification">Previous Qualification:</label><br>
+        <select id="qualification" name="qualification">
+            <option value="">--Select Qualification--</option>
+            <option value="12th">12th Standard</option>
+            <option value="Diploma">Diploma</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <br><br>
+
+        <hr>
+
+        <h2>Hobbies and Interests</h2>
+
+        <label>Select Your Hobbies:</label><br>
+
+        <input type="checkbox" id="reading" name="hobby" value="Reading">
+        <label for="reading">Reading</label>
+
+        <input type="checkbox" id="sports" name="hobby" value="Sports">
+        <label for="sports">Sports</label>
+
+        <input type="checkbox" id="music" name="hobby" value="Music">
+        <label for="music">Music</label>
+
+        <input type="checkbox" id="travelling" name="hobby" value="Travelling">
+        <label for="travelling">Travelling</label>
+
+        <br><br>
+
+        <hr>
+
+        <h2>Address Information</h2>
+
+        <label for="address">Full Address:</label><br>
+        <textarea id="address" name="address"
+                  rows="5" cols="35"
+                  placeholder="Enter your complete address"></textarea>
+
+        <br><br>
+
+        <label for="city">City:</label><br>
+        <input type="text" id="city" name="city"
+               placeholder="Enter your city">
+
+        <br><br>
+
+        <label for="state">State:</label><br>
+        <input type="text" id="state" name="state"
+               placeholder="Enter your state">
+
+        <br><br>
+
+        <hr>
+
+        <h2>Declaration</h2>
+
+        <input type="checkbox" id="declaration" name="declaration" required>
+        <label for="declaration">
+            I confirm that the information provided above is correct.
+        </label>
+
+        <br><br>
+
+        <input type="submit" value="Submit Registration">
+        <input type="reset" value="Reset Form">
+
+    </form>
+
+    <hr>
+
+    <footer>
+        <h3>Thank You!</h3>
+        <p>Thank you for registering with our college.</p>
+        <p>For any queries, contact the college admission department.</p>
+    </footer>
+
+</body>
+</html>

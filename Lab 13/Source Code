@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product and Service Cards</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <header>
+        <h1>Our Products and Services</h1>
+        <p>Explore our products and services at affordable prices.</p>
+    </header>
+
+    <section class="intro">
+        <h2>Welcome to Our Store</h2>
+        <p>
+            We provide a wide range of quality products and useful services
+            to make your daily life easier. Our aim is to provide reliable
+            products, good service, and a better shopping experience.
+        </p>
+    </section>
+
+    <h2 class="section-heading">Our Products</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="image">Product 1</div>
+            <h2>Smartphone</h2>
+            <p>
+                A modern smartphone with useful features, a clear display,
+                good storage, and a powerful battery for everyday use.
+            </p>
+            <h3>Price: ₹15,000</h3>
+            <button>View Details</button>
+        </div>
+
+        <div class="card">
+            <div class="image">Product 2</div>
+            <h2>Laptop</h2>
+            <p>
+                A useful laptop for students and professionals. It is suitable
+                for online classes, programming, office work, and entertainment.
+            </p>
+            <h3>Price: ₹45,000</h3>
+            <button>View Details</button>
+        </div>
+
+        <div class="card">
+            <div class="image">Product 3</div>
+            <h2>Headphones</h2>
+            <p>
+                Comfortable headphones that provide clear sound quality.
+                They are useful for listening to music, attending classes,
+                and online meetings.
+            </p>
+            <h3>Price: ₹2,000</h3>
+            <button>View Details</button>
+        </div>
+
+    </div>
+
+    <h2 class="section-heading">Our Services</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="image">Service 1</div>
+            <h2>Web Designing</h2>
+            <p>
+                We design simple and attractive websites for businesses,
+                students, and organizations according to their requirements.
+            </p>
+            <h3>Starting at ₹1,500</h3>
+            <button>View Details</button>
+        </div>
+
+        <div class="card">
+            <div class="image">Service 2</div>
+            <h2>Computer Repair</h2>
+            <p>
+                We provide basic computer repair and maintenance services
+                to help users keep their computers working properly.
+            </p>
+            <h3>Starting at ₹500</h3>
+            <button>View Details</button>
+        </div>
+
+        <div class="card">
+            <div class="image">Service 3</div>
+            <h2>Online Classes</h2>
+            <p>
+                We provide online learning support for students through
+                educational sessions and study materials.
+            </p>
+            <h3>Starting at ₹1,000</h3>
+            <button>View Details</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <h2>Contact Us</h2>
+        <p>Email: info@ourstore.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Thank you for visiting our website.</p>
+    </footer>
+
+</body>
+</html>
+
+External CSS File-
+*{
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+header {
+    background-color: #263b5e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+header h1 {
+    margin: 10px;
+}
+header p {
+    font-size: 17px;
+}
+.intro {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid #cccccc;
+    text-align: center;
+}
+.intro p {
+    line-height: 1.6;
+}
+.section-heading {
+    text-align: center;
+    color: #263b5e;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.container {
+    width: 95%;
+    margin: auto;
+    padding: 10px;
+    text-align: center;
+}
+.card {
+    display: inline-block;
+    width: 280px;
+    height: 390px;
+    background-color: white;
+    margin: 15px;
+    padding: 20px;
+    border: 2px solid #cccccc;
+    border-radius: 8px;
+    vertical-align: top;
+}
+
+.image {
+    height: 110px;
+    background-color: #dce6f1;
+    color: #263b5e;
+    border: 1px solid #9aafc8;
+    text-align: center;
+    padding: 40px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+.card h2 {
+    color: #263b5e;
+    margin: 10px;
+}
+.card p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #444444;
+    padding: 5px;
+}
+.card h3 {
+    color: #287a45;
+    margin: 12px;
+}
+button {
+    background-color: #263b5e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #416a9e;
+}
+footer {
+    background-color: #263b5e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+footer p {
+ margin: 8px}

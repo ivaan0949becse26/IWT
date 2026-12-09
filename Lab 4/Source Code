@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Course Information</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>COLLEGE COURSE INFORMATION</h1>
+        <h2>Welcome to Our College</h2>
+        <p>Explore Courses, Subjects and Learning Opportunities</p>
+        <p>Knowledge | Education | Skills | Success</p>
+    </header>
+
+    <hr>
+
+    <nav>
+        <h3>Navigation Menu</h3>
+        <a href="#home">Home</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#subjects">Subjects</a> |
+        <a href="#table">Course Details</a> |
+        <a href="#links">Useful Links</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <section id="home">
+        <h2>About Our College</h2>
+        <p>
+            Our college provides quality education in various fields
+            of engineering and technology. We focus on academic
+            excellence, practical knowledge and skill development.
+        </p>
+
+        <p>
+            Students are encouraged to participate in technical
+            activities, projects and other learning opportunities
+            to improve their knowledge and abilities.
+        </p>
+    </section>
+
+    <hr>
+
+    <section id="courses">
+        <h2>Courses Offered</h2>
+        <p>Our college offers the following courses:</p>
+
+        <ul>
+            <li>Computer Science and Engineering
+                <ol>
+                    <li>Web Technologies</li>
+                    <li>C Programming</li>
+                    <li>Data Structures</li>
+                    <li>Database Management</li>
+                    <li>Computer Networks</li>
+                </ol>
+            </li>
+
+            <li>Information Technology
+                <ol>
+                    <li>Web Development</li>
+                    <li>Software Engineering</li>
+                    <li>Operating Systems</li>
+                </ol>
+            </li>
+
+            <li>Electronics and Communication
+                <ol>
+                    <li>Digital Electronics</li>
+                    <li>Communication Systems</li>
+                    <li>Microprocessors</li>
+                </ol>
+            </li>
+
+            <li>Mechanical Engineering
+                <ol>
+                    <li>Engineering Mechanics</li>
+                    <li>Thermodynamics</li>
+                    <li>Manufacturing Technology</li>
+                </ol>
+            </li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="subjects">
+        <h2>Important Subjects</h2>
+        <p>Some important subjects studied by students are:</p>
+
+        <ol>
+            <li>Programming Languages
+                <ul>
+                    <li>C Programming</li>
+                    <li>Python Programming</li>
+                    <li>Java Programming</li>
+                </ul>
+            </li>
+
+            <li>Web Technologies
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </li>
+
+            <li>Computer Fundamentals
+                <ul>
+                    <li>Computer Organization</li>
+                    <li>Operating Systems</li>
+                    <li>Computer Networks</li>
+                </ul>
+            </li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <section id="table">
+        <h2>Course Details</h2>
+        <p>Below is the information about different courses:</p>
+
+        <table border="1" cellpadding="10">
+            <tr>
+                <th>Sr. No.</th>
+                <th>Course Name</th>
+                <th>Duration</th>
+                <th>Major Subject</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>B.E. CSE</td>
+                <td>4 Years</td>
+                <td>Computer Science</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>B.E. IT</td>
+                <td>4 Years</td>
+                <td>Information Technology</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>B.E. ECE</td>
+                <td>4 Years</td>
+                <td>Electronics</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>B.E. Mechanical</td>
+                <td>4 Years</td>
+                <td>Mechanical Engineering</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="links">
+        <h2>Useful Educational Links</h2>
+        <p>Students can use the following websites for additional learning:</p>
+
+        <ul>
+            <li>
+                <a href="https://www.w3schools.com/html/" target="_blank">
+                    Learn HTML
+                </a>
+                - Learn the basics of HTML.
+            </li>
+
+            <li>
+                <a href="https://www.w3schools.com/css/" target="_blank">
+                    Learn CSS
+                </a>
+                - Learn webpage styling.
+            </li>
+
+            <li>
+                <a href="https://www.w3schools.com/c/" target="_blank">
+                    Learn C Programming
+                </a>
+                - Understand C programming concepts.
+            </li>
+
+            <li>
+                <a href="https://www.geeksforgeeks.org/" target="_blank">
+                    GeeksforGeeks
+                </a>
+                - Explore computer science topics.
+            </li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Benefits of Technical Education</h2>
+
+        <ol>
+            <li>Improves technical knowledge.</li>
+            <li>Develops problem-solving abilities.</li>
+            <li>Builds programming skills.</li>
+            <li>Encourages creativity and innovation.</li>
+            <li>Provides career opportunities.</li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <aside>
+        <h2>Important Information for Students</h2>
+        <ul>
+            <li>Attend regular lectures and practical sessions.</li>
+            <li>Complete assignments on time.</li>
+            <li>Participate in workshops and seminars.</li>
+            <li>Explore additional learning resources.</li>
+            <li>Develop practical and technical skills.</li>
+        </ul>
+    </aside>
+
+    <hr>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+
+        <p><b>College Name:</b> ABC College</p>
+        <p><b>Email:</b> college@example.com</p>
+        <p><b>Phone:</b> +91-9876543210</p>
+        <p><b>Address:</b> College Campus, India</p>
+
+        <hr>
+
+        <p>For more information, contact our college administration.</p>
+        <p>&copy; 2026 College Course Information. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

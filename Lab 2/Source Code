@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Personal Website</title>
+</head>
+<body>
+
+    <header>
+        <h1 align="center">Welcome to My Personal Website</h1>
+        <hr>
+        <p align="center">
+            <a href="page1.html">Home</a> |
+            <a href="page2.html">Education</a> |
+            <a href="page3.html">Hobbies</a> |
+            <a href="page4.html">Future Goals</a>
+        </p>
+        <hr>
+    </header>
+
+    <main>
+        <h2><u>Ivaan Sharma</u></h2>
+
+        <p>Hello everyone! Welcome to my personal website.</p>
+
+        <p>
+            My name is <b>Ivaan Sharma</b>. I am a Computer Science
+            and Engineering student. I have created this website to
+            introduce myself, share my educational background,
+            describe my hobbies and explain my future goals.
+        </p>
+
+        <p>
+            I am from <b>Nagrota Bagwan</b>, a town located in
+            <b>Kangra district, Himachal Pradesh</b>.
+            I believe in learning new things, improving my skills
+            and making the best use of every opportunity.
+        </p>
+
+        
+        <hr>
+
+        <h2>My Personal Details</h2>
+
+        <table border="1" cellpadding="8">
+            <caption><b>About Me</b></caption>
+            <tr>
+                <th>Information</th>
+                <th>Details</th>
+            </tr>
+            <tr>
+                <td>Name</td>
+                <td>Ivaan Sharma</td>
+            </tr>
+            <tr>
+                <td>Hometown</td>
+                <td>Nagrota Bagwan, Himachal Pradesh</td>
+            </tr>
+            <tr>
+                <td>Course</td>
+                <td>Bachelor of Engineering</td>
+            </tr>
+            <tr>
+                <td>Branch</td>
+                <td>Computer Science and Engineering</td>
+            </tr>
+            <tr>
+                <td>Interests</td>
+                <td>Technology, Coding and Computers</td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h2>My Strengths</h2>
+        <ul>
+            <li>Willingness to learn new skills</li>
+            <li>Interest in technology and computers</li>
+            <li>Creative thinking and problem-solving</li>
+            <li>Positive attitude towards learning</li>
+        </ul>
+
+        <h2>Explore My Website</h2>
+        <p>Click the links below to learn more about me.</p>
+
+        <ol>
+            <li><a href="page2.html">My Education</a></li>
+            <li><a href="page3.html">My Hobbies and Interests</a></li>
+            <li><a href="page4.html">My Goals and Future</a></li>
+        </ol>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p align="center">
+            Thank you for visiting my personal website!
+        </p>
+    </footer>
+
+</body>
+</html>
+
+Page 2
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Education</title>
+</head>
+<body>
+
+    <header>
+        <h1 align="center"><u>My Education</u></h1>
+        <hr>
+        <p align="center">
+            <a href="page1.html">Home</a> |
+            <a href="page2.html">Education</a> |
+            <a href="page3.html">Hobbies</a> |
+            <a href="page4.html">Future Goals</a>
+        </p>
+        <hr>
+    </header>
+
+    <main>
+        <h2>My Schooling</h2>
+
+        <p>
+            I completed my schooling at
+            <b><i>Green Field Sr. Sec. School, Nagrota Bagwan</i></b>.
+            My school years helped me build a strong foundation
+            in academics and taught me important values such as
+            discipline, responsibility and teamwork.
+        </p>
+
+        <p>
+            School life also helped me develop communication skills,
+            confidence and the ability to work with others.
+            The knowledge I gained during those years continues
+            to help me in my college education.
+        </p>
+
+        
+
+        <hr>
+
+        <h2>My Higher Education</h2>
+
+        <p>
+            Currently, I am pursuing a
+            <b>Bachelor of Engineering (B.E.)</b> in
+            <b>Computer Science and Engineering</b> at
+            <b>Chitkara University of Engineering and Technology</b>.
+        </p>
+
+        <p>
+            Computer Science interests me because it combines
+            logical thinking, problem-solving and technology.
+            I look forward to gaining practical knowledge and
+            learning how computer systems and software work.
+        </p>
+
+        <h2>Educational Details</h2>
+
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>Level</th>
+                <th>Institution</th>
+                <th>Field</th>
+            </tr>
+            <tr>
+                <td>School Education</td>
+                <td>Green Field Sr. Sec. School</td>
+                <td>General Education</td>
+            </tr>
+            <tr>
+                <td>Higher Education</td>
+                <td>Chitkara University of Engineering and Technology</td>
+                <td>Computer Science and Engineering</td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h2>What I Want to Learn</h2>
+
+        <ol>
+            <li>Programming languages such as C and C++</li>
+            <li>HTML and website development</li>
+            <li>Computer networks and operating systems</li>
+            <li>Database management</li>
+            <li>Artificial intelligence and new technologies</li>
+        </ol>
+
+        <h2>My Learning Approach</h2>
+
+        <p>
+            I believe that regular practice is important for
+            understanding technical subjects. I try to understand
+            concepts, practise programming and learn from mistakes.
+            I also want to participate in projects that help me
+            apply classroom knowledge to real-world problems.
+        </p>
+
+        <hr>
+
+        <h3>Next Page</h3>
+        <p>
+            <a href="page3.html">
+                Click here to explore my hobbies and interests
+            </a>
+        </p>
+
+        <p><a href="page1.html">Back to Home</a></p>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p align="center">Education is a journey of continuous learning.</p>
+    </footer>
+
+</body>
+</html>
+
+Page 3
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Hobbies and Interests</title>
+</head>
+<body>
+
+    <header>
+        <h1 align="center"><u>My Hobbies and Interests</u></h1>
+        <hr>
+        <p align="center">
+            <a href="page1.html">Home</a> |
+            <a href="page2.html">Education</a> |
+            <a href="page3.html">Hobbies</a> |
+            <a href="page4.html">Future Goals</a>
+        </p>
+        <hr>
+    </header>
+
+    <main>
+        <h2>Introduction to My Interests</h2>
+
+        <p>
+            Everyone has different activities they enjoy doing
+            in their free time. My hobbies help me relax, explore
+            new ideas and develop useful skills.
+        </p>
+
+
+        <hr>
+
+        <h2>1. Technology and Coding</h2>
+
+        <p>
+            As a Computer Science and Engineering student,
+            I am interested in computers and technology.
+            I enjoy learning about programming, understanding
+            how software works and exploring new digital tools.
+        </p>
+
+        <h2>2. Gaming</h2>
+
+        <p>
+            Gaming is one of the activities I enjoy during
+            my free time. It can be an entertaining way to relax
+            and practise strategic thinking, planning and
+            decision-making when enjoyed in moderation.
+        </p>
+
+        <h2>3. Music</h2>
+
+        <p>
+            Music is another interest that I enjoy.
+            Listening to music helps me relax, refresh my mind
+            and make my free time more enjoyable.
+        </p>
+
+        <h2>4. Exploring New Technology</h2>
+
+        <p>
+            I like exploring new developments in computers
+            and technology. Learning about new tools and ideas
+            helps me understand how technology is changing
+            the world around us.
+        </p>
+
+        <hr>
+
+        <h2>My Favourite Activities</h2>
+
+        <ul>
+            <li>Learning about computers
+                <ul>
+                    <li>Practising programming</li>
+                    <li>Learning HTML</li>
+                </ul>
+            </li>
+            <li>Playing games</li>
+            <li>Listening to music</li>
+            <li>Exploring new technology</li>
+            <li>Spending time with friends and family</li>
+        </ul>
+
+        <h2>How My Hobbies Help Me</h2>
+
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>Hobby</th>
+                <th>Benefit</th>
+            </tr>
+            <tr>
+                <td>Coding</td>
+                <td>Improves logical thinking and problem-solving</td>
+            </tr>
+            <tr>
+                <td>Gaming</td>
+                <td>Encourages strategy and decision-making</td>
+            </tr>
+            <tr>
+                <td>Music</td>
+                <td>Provides relaxation and enjoyment</td>
+            </tr>
+            <tr>
+                <td>Exploring Technology</td>
+                <td>Increases knowledge and curiosity</td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h2>My Favourite Learning Resource</h2>
+
+        <p>
+            I can learn more about web development through
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+               target="_blank">MDN Web Docs: HTML</a>.
+            It provides information about HTML elements and
+            how they are used to create web pages.
+        </p>
+
+        <hr>
+
+        <h3>Next Page</h3>
+
+        <p>
+            <a href="page4.html">
+                Click here to read about my goals and future
+            </a>
+        </p>
+
+        <p><a href="page1.html">Back to Home</a></p>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p align="center">Hobbies make learning and life more enjoyable.</p>
+    </footer>
+
+</body>
+</html>
+
+Page 4
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Goals and Future</title>
+</head>
+<body>
+
+    <header>
+        <h1 align="center"><u>My Goals and Future</u></h1>
+        <hr>
+        <p align="center">
+            <a href="page1.html">Home</a> |
+            <a href="page2.html">Education</a> |
+            <a href="page3.html">Hobbies</a> |
+            <a href="page4.html">Future Goals</a>
+        </p>
+        <hr>
+    </header>
+
+    <main>
+        <h2>My Career Goal</h2>
+
+        <p>
+            My goal is to become a successful professional
+            in the field of Computer Science and Engineering.
+            As I have recently started my engineering journey,
+            I want to make the most of my college years by
+            learning new technologies and developing useful skills.
+        </p>
+
+       
+
+        <hr>
+
+        <h2>Skills I Want to Develop</h2>
+
+        <p>
+            I want to improve my knowledge of programming,
+            web development, artificial intelligence and other
+            areas of computer science. I also want to gain
+            practical experience by working on different projects.
+        </p>
+
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>Skill</th>
+                <th>My Objective</th>
+            </tr>
+            <tr>
+                <td>Programming</td>
+                <td>Write clear and efficient programs</td>
+            </tr>
+            <tr>
+                <td>Web Development</td>
+                <td>Build useful and informative websites</td>
+            </tr>
+            <tr>
+                <td>Communication</td>
+                <td>Express ideas clearly and confidently</td>
+            </tr>
+            <tr>
+                <td>Problem-Solving</td>
+                <td>Understand problems and find effective solutions</td>
+            </tr>
+            <tr>
+                <td>Teamwork</td>
+                <td>Work effectively with other people</td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h2>My Short-Term Goals</h2>
+
+        <ol>
+            <li>Understand the fundamentals of programming.</li>
+            <li>Complete my college practicals successfully.</li>
+            <li>Improve my HTML and web development skills.</li>
+            <li>Practise coding regularly.</li>
+            <li>Participate in academic and technical projects.</li>
+        </ol>
+
+        <h2>My Long-Term Goals</h2>
+
+        <ul>
+            <li>Become a skilled Computer Science professional.</li>
+            <li>Gain practical experience through projects and internships.</li>
+            <li>Learn about modern technologies and their applications.</li>
+            <li>Build a successful career in the technology industry.</li>
+            <li>Continue learning and improving throughout my career.</li>
+        </ul>
+
+        <hr>
+
+        <h2>My Message</h2>
+
+        <blockquote>
+            <p>
+                "Success comes through continuous learning,
+                patience, hard work and dedication."
+            </p>
+        </blockquote>
+
+        <p>
+            I believe that every new experience is an opportunity
+            to learn something valuable. I look forward to learning,
+            growing and making the best use of the opportunities
+            that come my way.
+        </p>
+
+        <hr>
+
+        <h2>Thank You!</h2>
+
+        <p>
+            Thank you for visiting my personal website.
+            This website represents a small part of who I am,
+            my educational journey, my interests and the goals
+            I hope to achieve in the future.
+        </p>
+
+        <p>
+            <a href="page1.html">Return to My Home Page</a>
+        </p>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p align="center">
+            Created by Ivaan Sharma |
+            Personal HTML Website
+        </p>
+    </footer>
+
+</body>
+</html>

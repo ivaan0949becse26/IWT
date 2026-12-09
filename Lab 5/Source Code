@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annual College Fest</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>ANNUAL COLLEGE FEST 2026</h1>
+        <h2>Welcome to the Biggest Celebration of Our College!</h2>
+        <p>Celebrate Talent, Creativity, Music and Innovation.</p>
+        <p>Fun | Entertainment | Competition | Memories</p>
+    </header>
+
+    <hr>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#about">About Event</a> |
+        <a href="#gallery">Gallery</a> |
+        <a href="#audio">Audio</a> |
+        <a href="#video">Video</a> |
+        <a href="#activities">Activities</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <section id="home">
+        <h2>Home</h2>
+        <p>
+            Welcome to our Annual College Fest 2026!
+            It is a special celebration where students get an
+            opportunity to showcase their talents, creativity
+            and skills through different cultural and technical events.
+        </p>
+
+        <p>
+            Join us for an exciting experience filled with music,
+            dance, competitions, games and entertainment.
+        </p>
+    </section>
+
+    <hr>
+
+    <section id="about">
+        <h2>About the Event</h2>
+        <p>
+            The Annual College Fest is one of the most exciting
+            events organized by our college. Students from
+            different departments participate in various activities
+            and competitions.
+        </p>
+
+        <p>
+            The main purpose of this event is to encourage
+            creativity, teamwork, confidence and interaction
+            among students.
+        </p>
+
+        <h3>Event Details</h3>
+        <p><b>Date:</b> 15 November 2026</p>
+        <p><b>Venue:</b> College Auditorium</p>
+        <p><b>Time:</b> 10:00 AM onwards</p>
+        <p><b>Entry:</b> Open to all college students</p>
+    </section>
+
+    <hr>
+
+    <section id="gallery">
+        <h2>Event Image Gallery</h2>
+        <p>Some exciting moments from our college celebrations.</p>
+
+        <img src="image.jpeg"
+             alt="College Fest Celebration"
+             width="300" height="200">
+
+        <img src="dance.jpg"
+             alt="Students Performing Dance"
+             width="300" height="200">
+
+        <img src="music.jpg"
+             alt="Music Performance"
+             width="300" height="200">
+    </section>
+
+    <hr>
+
+    <section id="audio">
+        <h2>Event Audio</h2>
+        <p>Listen to the music prepared for our college fest.</p>
+
+        <audio controls>
+            <source src="Song.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </section>
+
+    <hr>
+
+    <section id="video">
+        <h2>Event Video</h2>
+        <p>Watch the highlights of our college celebrations.</p>
+
+        <video width="400" height="250" controls>
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+    </section>
+
+    <hr>
+
+    <section id="activities">
+        <h2>Activities and Competitions</h2>
+
+        <ul>
+            <li>Dance Competition</li>
+            <li>Singing Competition</li>
+            <li>Fashion Show</li>
+            <li>Technical Quiz</li>
+            <li>Photography Competition</li>
+            <li>Indoor and Outdoor Games</li>
+        </ul>
+
+        <h3>Event Schedule</h3>
+
+        <table border="1">
+            <tr>
+                <th>Time</th>
+                <th>Activity</th>
+            </tr>
+
+            <tr>
+                <td>10:00 AM</td>
+                <td>Opening Ceremony</td>
+            </tr>
+
+            <tr>
+                <td>11:00 AM</td>
+                <td>Dance and Singing</td>
+            </tr>
+
+            <tr>
+                <td>01:00 PM</td>
+                <td>Lunch Break</td>
+            </tr>
+
+            <tr>
+                <td>02:00 PM</td>
+                <td>Games and Competitions</td>
+            </tr>
+
+            <tr>
+                <td>04:00 PM</td>
+                <td>Prize Distribution</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+        <h2>Contact Information</h2>
+        <p><b>College:</b> Annual College Fest Organizing Committee</p>
+        <p><b>Email:</b> collegefest@example.com</p>
+        <p><b>Venue:</b> College Auditorium</p>
+        <p>For registration and further information, contact the event organizers.</p>
+    </section>
+
+    <hr>
+
+    <footer>
+        <h3>Thank You for Visiting!</h3>
+        <p>Be a part of the celebration and make unforgettable memories.</p>
+        <p>&copy; 2026 Annual College Fest. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

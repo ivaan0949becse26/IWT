@@ -1,0 +1,276 @@
+<!DOCTYPE html> <html> <head> 
+<title>News Portal</title> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<link rel="stylesheet" href="style4.css">
+ </head>
+<body>
+<header>
+    <h1>DAILY NEWS PORTAL</h1>
+    <h3>Your Daily Source of News and Information</h3>
+    <p>Stay Updated | Stay Informed | Know the World</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#national">National</a>
+    <a href="#international">International</a>
+    <a href="#sports">Sports</a>
+    <a href="#technology">Technology</a>
+    <a href="#education">Education</a>
+</nav>
+
+<div class="container">
+
+    <div class="main-news" id="home">
+
+        <h2>Welcome to Daily News Portal</h2>
+
+        <p>
+            Welcome to Daily News Portal, a place where you
+            can read the latest news and important updates
+            from different parts of the world. Our website
+            provides information about education, sports,
+            technology, national and international news.
+        </p>
+
+        <p>
+            The main purpose of this news portal is to provide
+            useful information to readers in a simple and
+            organized manner. Readers can explore different
+            categories and stay informed about current events.
+        </p>
+
+        <hr>
+
+        <section id="national">
+            <h2>National News</h2>
+
+            <h3>Development and Progress in India</h3>
+
+            <p>
+                India is continuously making progress in
+                different fields such as education, science,
+                technology, agriculture and infrastructure.
+                Various development projects are being started
+                to improve facilities and provide better
+                opportunities to people.
+            </p>
+
+            <p>
+                The country is also focusing on digital
+                services, better transportation and
+                educational facilities. These developments
+                play an important role in the growth of the
+                country.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="international">
+            <h2>International News</h2>
+
+            <h3>Important Events Around the World</h3>
+
+            <p>
+                Different countries around the world are
+                working together in areas such as trade,
+                education, science and technology.
+                International meetings and events help
+                countries discuss important global issues.
+            </p>
+
+            <p>
+                News from different countries helps people
+                understand world events and learn about
+                different cultures, developments and
+                international activities.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="sports">
+            <h2>Sports News</h2>
+
+            <h3>Sports and Games</h3>
+
+            <p>
+                Sports play an important role in our daily
+                lives. Cricket, football, hockey, badminton
+                and many other games are popular among
+                people of different age groups.
+            </p>
+
+            <p>
+                Sports competitions provide opportunities
+                for players to show their talent and
+                represent their teams. They also encourage
+                teamwork, discipline and physical fitness.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="technology">
+            <h2>Technology News</h2>
+
+            <h3>New Developments in Technology</h3>
+
+            <p>
+                Technology is changing the way people
+                communicate, study and work. Computers,
+                smartphones and the internet have become
+                important parts of our daily lives.
+            </p>
+
+            <p>
+                New developments in Artificial Intelligence,
+                robotics and computer software are creating
+                new opportunities in different fields.
+                Technology is also helping students learn
+                new skills and gain information easily.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="education">
+            <h2>Education News</h2>
+
+            <h3>Importance of Digital Education</h3>
+
+            <p>
+                Education is an important part of personal
+                and social development. Schools and colleges
+                are using digital tools to improve the
+                learning experience of students.
+            </p>
+
+            <p>
+                Online classes, digital libraries and
+                educational websites help students access
+                study materials and learn new topics.
+                Students can also use the internet to
+                improve their knowledge and skills.
+            </p>
+        </section>
+
+    </div>
+
+    <div class="side-news">
+
+        <h2>Trending News</h2>
+
+        <ul>
+            <li>Latest Education Updates</li>
+            <li>New Technology Developments</li>
+            <li>Important National Events</li>
+            <li>International News Updates</li>
+            <li>Latest Sports Activities</li>
+        </ul>
+
+        <hr>
+
+        <h2>News Categories</h2>
+
+        <ul>
+            <li>National News</li>
+            <li>International News</li>
+            <li>Sports News</li>
+            <li>Technology News</li>
+            <li>Education News</li>
+            <li>Business News</li>
+        </ul>
+
+        <hr>
+
+        <h2>About Our Portal</h2>
+
+        <p>
+            Daily News Portal provides information about
+            different topics in one place. Our aim is to
+            make news reading simple and useful for
+            everyone.
+        </p>
+
+        <p>
+            The webpage is designed to adjust according
+            to different screen sizes such as computers,
+            tablets and mobile phones.
+        </p>
+
+    </div>
+
+</div>
+
+<footer>
+    <h2>Daily News Portal</h2>
+    <p>Email: dailynews@gmail.com</p>
+    <p>Phone: +91 9876543210</p>
+    <p>Thank you for visiting our website.</p>
+    <p>© 2026 Daily News Portal. All Rights Reserved.</p>
+</footer>
+</body> </html>
+External CSS File-
+body { margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f2f2f2; }
+header { background-color: navy; color: white; text-align: center; padding: 3vh; }
+header h1 { font-size: 3vw; }
+header p { font-size: 1rem; }
+nav { background-color: black; text-align: center; padding: 15px; }
+nav a { color: white; text-decoration: none; margin: 10px; font-size: 1rem; }
+.container { width: 90%; margin: auto; display: flex; flex-direction: row; }
+.main-news { background-color: white; width: 70%; padding: 20px; margin: 10px; }
+.main-news h2 { color: navy; }
+.main-news p { font-size: 1rem; line-height: 1.6; }
+.side-news { background-color: lightblue; width: 30%; padding: 20px; margin: 10px; }
+.side-news li { margin: 12px; }
+footer { background-color: navy; color: white; text-align: center; padding: 3vh; margin-top: 20px; }
+/* Tablet Screen */
+@media screen and (max-width: 768px) {
+.container {
+    flex-direction: column;
+}
+
+.main-news {
+    width: 90%;
+}
+
+.side-news {
+    width: 90%;
+}
+
+header h1 {
+    font-size: 5vw;
+}
+}
+/* Mobile Screen */
+@media screen and (max-width: 480px) {
+header h1 {
+    font-size: 7vw;
+}
+
+nav a {
+    display: block;
+    margin: 12px;
+}
+
+.container {
+    width: 95%;
+}
+
+.main-news {
+    width: 85%;
+    padding: 15px;
+}
+
+.side-news {
+    width: 85%;
+    padding: 15px;
+}
+
+.main-news p {
+    font-size: 0.9rem;
+}
+}
+

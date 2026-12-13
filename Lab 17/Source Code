@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Activity Gallery</title>
+
+  <link rel="stylesheet" href="style6.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>College Activity Gallery</h1>
+    <p>Explore the different activities and events of our college.</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a> |
+    <a href="#activities">Activities</a> |
+    <a href="#about">About</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to Our College</h2>
+
+    <p>
+      Our college provides many opportunities to students
+      to participate in academic, cultural and sports activities.
+      These activities help students improve their knowledge,
+      creativity, confidence and communication skills.
+    </p>
+
+    <p>
+      The College Activity Gallery displays different events
+      and activities organized by our college. Students can
+      explore these activities and learn about campus life.
+    </p>
+
+    <button>Explore Activities</button>
+  </section>
+
+  <section id="activities">
+
+    <h2>Our College Activities</h2>
+
+    <p>
+      Various activities are organized throughout the year.
+      Students take part in these events and get opportunities
+      to learn new things and develop their skills.
+    </p>
+
+    <div class="container">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1544531586-fde5298cdd40?w=600" alt="College seminar">
+
+        <h3>Technical Events</h3>
+
+        <p>
+          Technical events help students improve their
+          technical knowledge and practical skills.
+          These events include seminars, workshops,
+          coding competitions and project exhibitions.
+        </p>
+
+        <button>Read More</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600" alt="College students">
+
+        <h3>Cultural Activities</h3>
+
+        <p>
+          Cultural activities provide students with a
+          platform to show their talents. Students
+          participate in dancing, singing, drama and
+          other cultural programs.
+        </p>
+
+        <button>Read More</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?w=600" alt="Sports activity">
+
+        <h3>Sports Activities</h3>
+
+        <p>
+          Sports activities encourage teamwork,
+          discipline and physical fitness. Students
+          participate in different indoor and outdoor
+          games and competitions.
+        </p>
+
+        <button>Read More</button>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Our Activities</h2>
+
+    <p>
+      College activities are an important part of student life.
+      They provide learning experiences outside the classroom.
+      Students get a chance to interact with others, share ideas
+      and develop their interests.
+    </p>
+
+    <p>
+      Our college encourages every student to participate
+      in different activities. These programs make college
+      life interesting and help students gain confidence.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Information</h2>
+
+    <p>Email: college@gmail.com</p>
+    <p>Phone: 9876543210</p>
+    <p>Address: College Campus, India</p>
+  </section>
+
+  <footer>
+    <p>College Activity Gallery</p>
+    <p>Created for Internet and Web Technology Practical</p>
+  </footer>
+
+</body>
+</html>
+
+External CSS File-
+
+body {
+  background-color: lightgray;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  animation: slide 2s;
+}
+
+header h1 {
+  font-size: 32px;
+}
+
+nav {
+  background-color: lightblue;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  color: navy;
+  text-decoration: none;
+  margin: 15px;
+  font-weight: bold;
+  transition: color 0.5s;
+}
+
+nav a:hover {
+  color: red;
+}
+
+section {
+  background-color: white;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 8px;
+}
+
+h2 {
+  color: navy;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background-color: lightblue;
+  width: 280px;
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+  transition: transform 0.5s, box-shadow 0.5s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 5px 5px 12px gray;
+}
+
+.card img {
+  width: 100%;
+  height: 170px;
+  border-radius: 8px;
+  transition: transform 0.5s;
+}
+
+.card img:hover {
+  transform: scale(1.08) rotate(2deg);
+}
+
+button {
+  background-color: navy;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.5s, transform 0.5s;
+}
+
+button:hover {
+  background-color: darkblue;
+  transform: scale(1.1);
+}
+
+footer {
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+@keyframes slide {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
